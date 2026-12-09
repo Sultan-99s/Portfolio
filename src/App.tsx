@@ -1,7 +1,7 @@
 import { display_img, img_1, img_2, cv_pdf, img_3 } from "./media";
 
 
-import { Brain, Github, Linkedin, Mail, FileText, ChevronRight, Code2, Database, LineChart, ExternalLink, Sun, Moon } from 'lucide-react';
+import { Brain, Github, Linkedin, Mail, FileText, ChevronRight, ShieldCheck, BrainCircuit, DatabaseZap, LineChart, ExternalLink, Sun, Moon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 function useTheme() {
@@ -111,9 +111,8 @@ function App() {
 
           <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div className="space-y-6">
-              <p className="text-lg text-gray-700 dark:text-gray-300">
-                With a strong foundation in mathematics and computer science, I'm dedicated to pushing the boundaries of AI technology.
-                My journey in AI/ML began during my undergraduate studies and has evolved into a passion for developing innovative solutions.
+              <p className="text-lg text-gray-700 dark:text-gray-300 text-justify hyphens-auto">
+                With a strong problem-solving mindset and a background in computer engineering, I began exploring AI and machine learning during my undergraduate studies, where I also worked on biomedical research. Over time, my interests expanded toward cybersecurity, particularly cyberattack analysis, intrusion detection, and secure intelligent systems. I am currently pursuing a PhD in cybersecurity, focusing on developing practical and reliable solutions to real-world security challenges.
               </p>
               
               <div className="space-y-4">
@@ -183,7 +182,19 @@ function App() {
               <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
                 <div className="flex flex-col items-center">
                   <div className="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                    <Brain className="h-6 w-6" />
+                    <ShieldCheck className="h-6 w-6" />
+                  </div>
+                  <div className="mt-5 text-center">
+                    <h3 className="text-lg leading-6 font-medium text-gray-900 dark:text-white">Cybersecurity</h3>
+                    <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                      Intrusion Detection, Threat Analysis, Security Assessment
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex flex-col items-center">
+                  <div className="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                    <BrainCircuit className="h-6 w-6" />
                   </div>
                   <div className="mt-5 text-center">
                     <h3 className="text-lg leading-6 font-medium text-gray-900 dark:text-white">Machine Learning</h3>
@@ -195,19 +206,7 @@ function App() {
 
                 <div className="flex flex-col items-center">
                   <div className="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                    <Code2 className="h-6 w-6" />
-                  </div>
-                  <div className="mt-5 text-center">
-                    <h3 className="text-lg leading-6 font-medium text-gray-900 dark:text-white">Programming</h3>
-                    <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                      Python, R, SQL, JavaScript
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex flex-col items-center">
-                  <div className="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                    <Database className="h-6 w-6" />
+                    <DatabaseZap className="h-6 w-6" />
                   </div>
                   <div className="mt-5 text-center">
                     <h3 className="text-lg leading-6 font-medium text-gray-900 dark:text-white">Data Engineering</h3>
@@ -404,7 +403,7 @@ function App() {
                   type="text"
                   id="name"
                   name='name'
-                  className="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-gray-900 dark:text-white"
+                  className="mt-1 block w-full rounded-md px-3 py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 shadow-sm placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/40 text-gray-900 dark:text-white"
                   placeholder="Your Name"
                 />
               </div>
@@ -416,7 +415,7 @@ function App() {
                   type="email"
                   id="email"
                   name='email'
-                  className="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-gray-900 dark:text-white"
+                  className="mt-1 block w-full rounded-md px-3 py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 shadow-sm placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/40 text-gray-900 dark:text-white"
                   placeholder="you@example.com"
                 />
               </div>
@@ -428,7 +427,7 @@ function App() {
                   id="message"
                   name='message'
                   rows={4}
-                  className="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-700 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-gray-900 dark:text-white"
+                  className="mt-1 block w-full rounded-md px-3 py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 shadow-sm placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/40 text-gray-900 dark:text-white"
                   placeholder="Your message..."
                 />
               </div>
