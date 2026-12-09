@@ -1,7 +1,7 @@
 import { display_img, img_1, img_2, cv_pdf, img_3 } from "./media";
 
 
-import { Brain, Github, Linkedin, Mail, FileText, ChevronRight, ShieldCheck, BrainCircuit, DatabaseZap, LineChart, ExternalLink, Sun, Moon } from 'lucide-react';
+import { Brain, Github, Linkedin, Mail, FileText, ChevronRight, ShieldCheck, BrainCircuit, DatabaseZap, LineChart, ExternalLink, GraduationCap, Sun, Moon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 function useTheme() {
@@ -300,6 +300,16 @@ function App() {
             <p className="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-4xl">
               Research Work
             </p>
+            <a
+              href="https://scholar.google.com/citations?user=S8uc16QAAAAJ&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center gap-2 px-5 py-2 rounded-full text-sm font-medium text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-500/10 ring-1 ring-blue-200 dark:ring-blue-400/30 hover:bg-blue-100 dark:hover:bg-blue-500/20 transition-colors"
+            >
+              <GraduationCap className="h-5 w-5" />
+              Google Scholar
+              <ExternalLink className="h-4 w-4" />
+            </a>
           </div>
 
           <div className="space-y-8">
