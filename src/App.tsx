@@ -40,13 +40,16 @@ function App() {
           <div className="relative pb-8 sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32">
             <main className="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
               <div className="sm:text-center lg:text-left">
-                <h1 className="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
-                  <span className="block">Cybersecurity Engineer</span>
-                  <span className="block text-blue-400">Specializing in AI/ML, Computer Vision & NLP</span>
+                <h1 className="text-center">
+                  <span className="block pb-1 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">
+                    Doctoral Researcher in Cybersecurity
+                  </span>
+                  <span className="block mt-3 text-lg sm:text-xl md:text-2xl font-medium text-cyan-200">
+                    Specializing in AI/ML, Cyberattack Detection, Quantum Technologies, UAV Security, and Intelligent Security Systems
+                  </span>
                 </h1>
                 <p className="mt-3 text-base text-gray-300 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
-                  Passionate about leveraging artificial intelligence to solve real-world problems. 
-                  Experienced in deep learning, computer vision, and natural language processing.
+                  Specialized in cybersecurity, with experience in cyberattack analysis, intrusion detection, security assessment, and the development of AI-driven defense mechanisms for emerging technologies, including UAVs and quantum systems.
                 </p>
                 <div className="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start space-x-4">
                   <div className="rounded-md shadow">
