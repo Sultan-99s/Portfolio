@@ -3,6 +3,7 @@ import { display_img, img_1, img_2, cv_pdf, img_3 } from "./media";
 
 import { Brain, Github, Linkedin, Mail, FileText, ChevronRight, ShieldCheck, BrainCircuit, DatabaseZap, LineChart, ExternalLink, GraduationCap, Sun, Moon } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import Achievements, { hasCertificates } from './components/Achievements';
 
 function useTheme() {
   const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'));
@@ -25,10 +26,11 @@ function App() {
               <Brain className="h-8 w-8 text-blue-600 dark:text-blue-400" />
               <span className="ml-2 text-xl font-semibold">Sultan Moheuddin</span>
             </div>
-            <div className="flex items-center space-x-6">
+            <div className="flex items-center space-x-4 lg:space-x-6">
               <a href="#about" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a>
               <a href="#projects" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Projects</a>
               <a href="#publications" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Publications</a>
+              {hasCertificates && <a href="#achievements" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Achievements</a>}
               <a href="#contact" className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a>
               <button
                 type="button"
@@ -392,6 +394,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      <Achievements />
 
       {/* Contact Section */}
       <section id="contact" className="py-20 bg-gray-50 dark:bg-gray-900">
